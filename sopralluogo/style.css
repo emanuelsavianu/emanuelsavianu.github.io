@@ -1,3 +1,4 @@
+@page { size: A4; margin: 14mm 12mm; }
 :root {
   --navy: #1A2F4C;
   --navy-2: #142438;
@@ -195,8 +196,13 @@ summary { cursor: pointer; font-weight: 800; color: var(--navy); }
   .print-btn, .gallery { display: none !important; }
   .stats { margin-top: 0; grid-template-columns: repeat(4, 1fr); box-shadow: none; }
   .stat, .card, .table-wrap, details, .docs, .notice { box-shadow: none; }
-  h2 { page-break-after: avoid; }
+  h2 { margin: 6mm 0 2mm; page-break-after: avoid; }
+  .hero { padding: 0 0 6mm; }
+  .cards { gap: 8px; }
+  .card { padding: 10px; }
+  .stat { padding: 10px; }
   tr { page-break-inside: avoid; }
+  .card, .stat, .notice, .shot, .docs, details { break-inside: avoid; }
   .table-wrap { overflow: visible; border: 0; }
   table { font-size: 7.6pt; }
   th { background: var(--navy) !important; color: var(--cream) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
