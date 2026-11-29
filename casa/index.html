@@ -7514,6 +7514,14 @@ three/build/three.module.js:
     btn.textContent = mini ? 'Comandi' : 'Chiudi';
   }
   btn.addEventListener('click', function(){ apply(!ui.classList.contains('mini')); });
+  // Su mobile, scelta una vista o un livello il pannello si richiude:
+  // il modello occupa tutto lo schermo e la scelta si vede subito.
+  document.addEventListener('click', function(e){
+    var t = e.target.closest ? e.target.closest('.btns button[data-view], .btns button[data-mode]') : null;
+    if (!t || !mq.matches) return;
+    if (ui.classList.contains('mini')) return;
+    setTimeout(function(){ apply(true); }, 220);
+  });
   function sync(){ apply(mq.matches); }
   sync();
   mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync);
