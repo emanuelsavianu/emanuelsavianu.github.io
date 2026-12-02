@@ -1,7 +1,7 @@
 const CONFIG = {
   // Bump this when you change doctors, assignments, or other config data
   // so existing users get prompted to update their localStorage
-  "configDataVersion": "2026-11-21T14:12:38Z",
+  "configDataVersion": "2026-12-02T08:30:06Z",
   "places": [
     "Guadagnoli",
     "Baldaccio",
@@ -57,7 +57,44 @@ const CONFIG = {
           "mat": true
         }
       },
-      "unavailPeriods": [],
+      "unavailPeriods": [
+        {
+          "from": "2027-01-13",
+          "to": "2027-01-13"
+        },
+        {
+          "from": "2027-01-15",
+          "to": "2027-01-15"
+        },
+        {
+          "from": "2027-01-16",
+          "to": "2027-01-16"
+        },
+        {
+          "from": "2027-01-20",
+          "to": "2027-01-20"
+        },
+        {
+          "from": "2027-01-22",
+          "to": "2027-01-22"
+        },
+        {
+          "from": "2027-01-23",
+          "to": "2027-01-23"
+        },
+        {
+          "from": "2027-01-27",
+          "to": "2027-01-27"
+        },
+        {
+          "from": "2027-01-29",
+          "to": "2027-01-29"
+        },
+        {
+          "from": "2027-01-30",
+          "to": "2027-01-30"
+        }
+      ],
       "monthlyBudget": 152,
       "aft": ""
     },
