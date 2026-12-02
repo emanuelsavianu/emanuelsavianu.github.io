@@ -65,17 +65,28 @@ const DRIVE_BASE = DRIVE.base;
 const entry = (file) => DRIVE.files[`colleghi/modulistica/${file}`];
 const driveUrl = (file) => `${DRIVE_BASE}${entry(file).id}`;
 
+// Un PDF può stare in DUE posti: nel repository (GitHub Pages lo pubblica sullo
+// stesso percorso, 200 application/pdf) oppure su Google Drive (mappa sopra).
+// Se il file è nella cartella, vince il file locale. Motivo: un URL indicizzato
+// che risponde 301 verso drive.google.com/uc finisce in Search Console come
+// «Indicizzata ma bloccata da robots.txt», perché Drive disallow /uc.
+const onDisk = readdirSync(DIR)
+  .filter((f) => extname(f).toLowerCase() === '.pdf')
+  .sort();
+const isLocal = (file) => onDisk.includes(file);
+const hrefOf = (file) => (isLocal(file) ? file : driveUrl(file));
+const sizeOf = (file) => (isLocal(file) ? statSync(join(DIR, file)).size : entry(file).size);
+
 // --- coerenza dati <-> mappa Drive: il controllo che impedisce il ritorno del 404
 const listed = data.gruppi.flatMap((g) => g.voci.map((v) => v.file));
 const dupes = listed.filter((f, i) => listed.indexOf(f) !== i);
-const missingDrive = listed.filter((f) => !entry(f) || !entry(f).id);
+const missingDrive = listed.filter((f) => !isLocal(f) && (!entry(f) || !entry(f).id));
 const mapped = Object.keys(DRIVE.files)
   .filter((k) => k.startsWith('colleghi/modulistica/'))
   .map((k) => k.slice('colleghi/modulistica/'.length));
 const orphanDrive = mapped.filter((f) => !listed.includes(f));
-// Un PDF rimesso nella cartella (invece che su Drive) è uno spreco di repository:
-// va segnalato, non ignorato.
-const onDisk = readdirSync(DIR).filter((f) => extname(f).toLowerCase() === '.pdf').sort();
+// Un PDF nella cartella che non è in elenco è un file senza didascalia: la
+// pagina non lo mostra e nessuno lo linka. Va segnalato, non ignorato.
 const unlisted = onDisk.filter((f) => !listed.includes(f));
 const problems = [];
 if (dupes.length) problems.push(`voci duplicate nel JSON: ${[...new Set(dupes)].join(', ')}`);
@@ -100,11 +111,11 @@ function renderSections() {
     out.push(`            <p class="mod-intro">${esc(g.intro)}</p>`);
     out.push('            <ul class="mod-list">');
     for (const v of g.voci) {
-      const size = peso(entry(v.file).size);
+      const size = peso(sizeOf(v.file));
       const meta = [v.ente, v.pagine === 1 ? '1 pagina' : `${v.pagine} pagine`].join(' · ');
       const k = norm([v.titolo, v.desc, v.ente, v.file].join(' '));
       out.push(
-        `                <li class="mod-item" data-k="${esc(k)}"><a href="${esc(driveUrl(v.file))}" target="_blank" rel="noopener">` +
+        `                <li class="mod-item" data-k="${esc(k)}"><a href="${esc(hrefOf(v.file))}" target="_blank" rel="noopener">` +
           `<span class="mod-body"><span class="mod-title">${esc(v.titolo)}</span>` +
           `<span class="mod-meta">${esc(meta)}</span>` +
           `<span class="mod-desc">${esc(v.desc)}</span>` +

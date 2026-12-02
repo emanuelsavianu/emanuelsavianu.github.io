@@ -1,8 +1,8 @@
 {
  "cartella": "savianu.it-website-files",
  "base": "https://drive.google.com/uc?export=download&id=",
- "aggiornata": "2026-11-22",
- "nota": "I PDF e gli archivi scaricabili del sito non stanno nel repository GitHub (limiti di dimensione per account) ma in questa cartella di Google Drive, condivisa come 'chiunque abbia il link'. La chiave e' il percorso che il file aveva nel sito; l'id e' quello Drive. Serve a tools/build-modulistica.mjs (href + peso) e ai link delle pagine. Dopo un aggiornamento: rclone copy su gdrive:savianu.it-website-files, rclone link del file, aggiornare id/size qui.",
+ "aggiornata": "2026-11-30",
+ "nota": "I PDF e gli archivi scaricabili del sito non stanno nel repository GitHub (limiti di dimensione per account) ma in questa cartella di Google Drive, condivisa come 'chiunque abbia il link'. La chiave e' il percorso che il file aveva nel sito; l'id e' quello Drive. Serve a tools/build-modulistica.mjs (href + peso) e ai link delle pagine. Dopo un aggiornamento: rclone copy su gdrive:savianu.it-website-files, rclone link del file, aggiornare id/size qui. Eccezione: i due facsimile che Google ha in indice (facsimile-certificato-malattia-inps.pdf, facsimile-capacita-intendere-volere.pdf) stanno NEL repository e sono serviti da GitHub Pages sullo stesso percorso: un 301 verso drive.google.com/uc li faceva comparire in Search Console come «Indicizzata ma bloccata da robots.txt». Se un giorno vanno aggiornati, si sostituiscono nel repo; non vanno rimessi nella mappa.",
  "files": {
   "colleghi/allegati/covid-2026-2027-RCP-Comirnaty-XFG.pdf": {
    "id": "1mkMpT1IIsU_Ny4PXJXCdQZgkD45343D9",
@@ -71,14 +71,6 @@
   "colleghi/modulistica/facsimile-attestato-trasporto-salma.pdf": {
    "id": "1HkKm21ANQFApb8KVPk9os8qYoypibjGP",
    "size": 23200
-  },
-  "colleghi/modulistica/facsimile-capacita-intendere-volere.pdf": {
-   "id": "1Yzb-Qw-pWu-G8Ya_wQrEzH1n1oqyIgwx",
-   "size": 76026
-  },
-  "colleghi/modulistica/facsimile-certificato-malattia-inps.pdf": {
-   "id": "18Y86Jf91NXCuiGKpfL2E3j44HsnR5wb_",
-   "size": 80404
   },
   "colleghi/modulistica/facsimile-consenso-vaccinazione.pdf": {
    "id": "1xi74E69eJlhEISh6ZnjtniFEJNCf8eNP",

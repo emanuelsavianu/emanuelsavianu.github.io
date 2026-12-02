@@ -1,11 +1,11 @@
 /**
  * GENERATO da tools/gen-pdf-redirects.mjs — non modificare a mano.
  *
- * Vecchi URL dei documenti scaricabili (65 voci): i file non sono
+ * Vecchi URL dei documenti scaricabili (63 voci): i file non sono
  * più nel repository GitHub ma su Google Drive, cartella «savianu.it-website-files».
  * Il worker risponde 301 verso Drive, così link in entrata, bookmark e
  * documenti indicizzati continuano a funzionare.
- * Fonte: pdf-drive-map.json (aggiornata 2026-11-22).
+ * Fonte: pdf-drive-map.json (aggiornata 2026-11-30).
  */
 
 export const PDF_REDIRECTS = {
@@ -24,8 +24,6 @@ export const PDF_REDIRECTS = {
   '/colleghi/modulistica/facsimile-anamnestico-patente-guida.pdf': 'https://drive.google.com/uc?export=download&id=1xjqnW0tMsdK0OHdxv-9mDfBh7TYVSbCC',
   '/colleghi/modulistica/facsimile-anamnestico-porto-armi.pdf': 'https://drive.google.com/uc?export=download&id=1jMESugvDw_cnd1FADb8ow02UIHnwdYsA',
   '/colleghi/modulistica/facsimile-attestato-trasporto-salma.pdf': 'https://drive.google.com/uc?export=download&id=1HkKm21ANQFApb8KVPk9os8qYoypibjGP',
-  '/colleghi/modulistica/facsimile-capacita-intendere-volere.pdf': 'https://drive.google.com/uc?export=download&id=1Yzb-Qw-pWu-G8Ya_wQrEzH1n1oqyIgwx',
-  '/colleghi/modulistica/facsimile-certificato-malattia-inps.pdf': 'https://drive.google.com/uc?export=download&id=18Y86Jf91NXCuiGKpfL2E3j44HsnR5wb_',
   '/colleghi/modulistica/facsimile-consenso-vaccinazione.pdf': 'https://drive.google.com/uc?export=download&id=1xi74E69eJlhEISh6ZnjtniFEJNCf8eNP',
   '/colleghi/modulistica/facsimile-constatazione-decesso.pdf': 'https://drive.google.com/uc?export=download&id=1ysdtdIxf_E0htFCLPFj_fcciu71PB3sJ',
   '/colleghi/modulistica/facsimile-inail-infortunio-mod1ss.pdf': 'https://drive.google.com/uc?export=download&id=1r3cMBRgu6MyLwmxJTr4K3G0BdBUQ7gjE',
