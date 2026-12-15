@@ -1,7 +1,7 @@
 const CONFIG = {
   // Bump this when you change doctors, assignments, or other config data
   // so existing users get prompted to update their localStorage
-  "configDataVersion": "2026-12-02T08:30:06Z",
+  "configDataVersion": "2026-12-15T14:19:02Z",
   "places": [
     "Guadagnoli",
     "Baldaccio",
@@ -1192,7 +1192,12 @@ const CONFIG = {
       ]
     }
   },
-  "placeInactive": {},
+  // Referente 15/12/2026: gennaio 2027 si fa solo per periferiche (M.S.Savino,
+  // Subbiano) e COT. Le due CdC di Arezzo restano fuori da gennaio.
+  "placeInactive": {
+    "Baldaccio": ["2027-01"],
+    "Guadagnoli": ["2027-01"]
+  },
   "placeActiveFrom": {
     "Baldaccio": "2027-01",
     "Guadagnoli": "2027-01"
