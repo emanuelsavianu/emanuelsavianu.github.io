@@ -431,6 +431,33 @@
         .cat-cta:hover .cat-cta-go { background: rgba(224, 185, 118, .14); }
         .cat-cta:hover .cat-cta-go, .cat-cta:focus-visible .cat-cta-go { transform: translateX(4px); }
 
+        /* ── Barra "Comunicazioni" in testa all'area ──────────────────── */
+        .cat-com-bar {
+            display: flex; align-items: center; gap: 14px;
+            margin: 0 0 18px; padding: 14px 18px;
+            background: var(--primary); color: var(--accent-on-dark);
+            border: 1px solid var(--accent); border-left: 5px solid var(--accent);
+            border-radius: var(--radius-md); text-decoration: none;
+            box-shadow: 0 10px 24px -14px var(--color-shadow);
+            transition: transform .18s ease, box-shadow .18s ease;
+        }
+        .cat-com-bar:hover, .cat-com-bar:focus-visible {
+            transform: translateY(-2px); box-shadow: 0 18px 34px -16px var(--color-shadow);
+        }
+        .cat-com-bar:focus-visible { outline: 3px solid var(--accent-text); outline-offset: 3px; }
+        body.dark-mode .cat-com-bar { background: var(--color-brand-light); }
+        .cat-com-bar > i:first-child { font-size: 1.35rem; color: var(--accent-on-dark); flex: none; }
+        .cat-com-bar-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+        .cat-com-bar-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.5rem;
+            font-weight: 600; line-height: 1.05; color: var(--white); letter-spacing: .01em; }
+        .cat-com-bar-sub { font-size: .78rem; line-height: 1.35; color: rgba(246, 241, 231, .82); }
+        .cat-com-bar-go { margin-left: auto; color: var(--accent-on-dark); flex: none;
+            width: 32px; height: 32px; display: grid; place-items: center;
+            border: 1px solid var(--accent); border-radius: 50%; font-size: .85rem;
+            transition: transform .18s ease, background .18s ease; }
+        .cat-com-bar:hover .cat-com-bar-go, .cat-com-bar:focus-visible .cat-com-bar-go {
+            transform: translateX(4px); background: rgba(224, 185, 118, .14); }
+
         /* ── Catalogo colleghi (2026-11-06) ───────────────────────────── */
         /* La barra catalogo è sticky: senza questo offset un link a #ancora
            fa atterrare il titolo sotto la barra. 165px copre la barra a
@@ -597,6 +624,17 @@
             <span>Colleghi</span>
         </nav>
 
+        <!-- Barra "Comunicazioni" in testa alla pagina: apre la raccolta delle comunicazioni ufficiali -->
+        <a class="cat-com-bar" href="comunicazioni-2026.html"
+           aria-label="Comunicazioni ufficiali 2026 per la Medicina Generale — ultima del 15 dicembre 2026">
+            <i class="fas fa-book-open" aria-hidden="true"></i>
+            <span class="cat-com-bar-text">
+                <span class="cat-com-bar-title">Comunicazioni</span>
+                <span class="cat-com-bar-sub">Ufficiali 2026 · INPS · AIFA · Ministero · Ordini &mdash; ultima del 15 dicembre 2026</span>
+            </span>
+            <i class="fas fa-arrow-right cat-com-bar-go" aria-hidden="true"></i>
+        </a>
+
         <!-- ══════════════════════════════════════════════
                      HERO — Risorse per i colleghi
                      ══════════════════════════════════════════════ -->
@@ -736,9 +774,10 @@
                 </ul>
             </section>
             <section class="cat-area" id="area-strumenti" data-area="strumenti" aria-labelledby="h-strumenti">
-                <h2 class="cat-h2" id="h-strumenti"><i class="fas fa-toolbox" aria-hidden="true"></i>Software, turni e strumenti di studio<span class="cat-n"> 9</span></h2>
+                <h2 class="cat-h2" id="h-strumenti"><i class="fas fa-toolbox" aria-hidden="true"></i>Software, turni e strumenti di studio<span class="cat-n"> 10</span></h2>
                 <p class="cat-intro">Millewin e i suoi manuali, RUAP e turni, calcolatori, note operative sempre aggiornate.</p>
-                <ul class="cat-list" data-area="strumenti" data-more="Mostra tutte le 9 risorse">
+                <ul class="cat-list" data-area="strumenti" data-more="Mostra tutte le 10 risorse">
+                    <li class="cat-item" data-g="" data-k="comunicazioni ufficiali 2026 raccolta verificata delle comunicazioni 2026 per la medicina generale, in ordine cronologico, con sintesi e link alle fonti ufficiali. comunicazioni circolari note"><a href="comunicazioni-2026.html"><i class="fas fa-book-open" aria-hidden="true"></i><span class="cat-body"><span class="cat-title">Comunicazioni ufficiali 2026</span><span class="cat-sub">INPS · AIFA · Ministero · Ordini</span></span></a></li>
                     <li class="cat-item" data-g="manuale pdf" data-k="risorse informative e manualistica manuali millewin, istruzioni di studio, codici e nomenclatori, fogli per il paziente, procedure aziendali. manuali pdf scaricabili manuale pdf"><a href="risorse-informative.html"><i class="fas fa-file-pdf" aria-hidden="true"></i><span class="cat-body"><span class="cat-title">Risorse informative e manualistica</span><span class="cat-sub">22 PDF · manuali Millewin, moduli, procedure</span></span></a></li>
                     <li class="cat-item" data-g="ruap" data-k="calcolatore turni ruap calcolo e consultazione dei turni ruap della cooperativa. turni calendario ruap"><a href="./RUAP/"><i class="fas fa-calendar-check" aria-hidden="true"></i><span class="cat-body"><span class="cat-title">Calcolatore turni RUAP</span><span class="cat-sub">Ruolo Unico di Assistenza Primaria</span></span></a></li>
                     <li class="cat-item" data-g="ruap" data-k="gestore turni universale applicazione per costruire i turni e calcolare ferie e coperture. ferie ruap"><a href="gestoreturni/gestoreturni.html"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i><span class="cat-body"><span class="cat-title">Gestore turni universale</span><span class="cat-sub">Configurabile · ferie e coperture</span></span></a></li>

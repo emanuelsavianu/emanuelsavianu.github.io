@@ -1,7 +1,7 @@
 {
  "cartella": "savianu.it-website-files",
  "base": "https://drive.google.com/uc?export=download&id=",
- "aggiornata": "2026-11-30",
+ "aggiornata": "2026-12-17",
  "nota": "I PDF e gli archivi scaricabili del sito non stanno nel repository GitHub (limiti di dimensione per account) ma in questa cartella di Google Drive, condivisa come 'chiunque abbia il link'. La chiave e' il percorso che il file aveva nel sito; l'id e' quello Drive. Serve a tools/build-modulistica.mjs (href + peso) e ai link delle pagine. Dopo un aggiornamento: rclone copy su gdrive:savianu.it-website-files, rclone link del file, aggiornare id/size qui. Eccezione: i due facsimile che Google ha in indice (facsimile-certificato-malattia-inps.pdf, facsimile-capacita-intendere-volere.pdf) stanno NEL repository e sono serviti da GitHub Pages sullo stesso percorso: un 301 verso drive.google.com/uc li faceva comparire in Search Console come «Indicizzata ma bloccata da robots.txt». Se un giorno vanno aggiornati, si sostituiscono nel repo; non vanno rimessi nella mappa.",
  "files": {
   "colleghi/allegati/covid-2026-2027-RCP-Comirnaty-XFG.pdf": {
@@ -255,6 +255,10 @@
   "ssn/pdf/schede-pazienti-A4-traduttori.zip": {
    "id": "1QtyoRiIyFtLaOM7369sFyb78PsP592JN",
    "size": 27862236
+  },
+  "colleghi/comunicazioni/nao-doac-appropriatezza-prescrittiva-15-12-2026.pdf": {
+   "id": "1UAXaTzsmha8rwJJfwq7pgjzyx4KkMDyR",
+   "size": 526433
   }
  }
 }

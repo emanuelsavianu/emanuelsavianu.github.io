@@ -1,17 +1,18 @@
 /**
  * GENERATO da tools/gen-pdf-redirects.mjs — non modificare a mano.
  *
- * Vecchi URL dei documenti scaricabili (63 voci): i file non sono
+ * Vecchi URL dei documenti scaricabili (64 voci): i file non sono
  * più nel repository GitHub ma su Google Drive, cartella «savianu.it-website-files».
  * Il worker risponde 301 verso Drive, così link in entrata, bookmark e
  * documenti indicizzati continuano a funzionare.
- * Fonte: pdf-drive-map.json (aggiornata 2026-11-30).
+ * Fonte: pdf-drive-map.json (aggiornata 2026-12-17).
  */
 
 export const PDF_REDIRECTS = {
   '/colleghi/allegati/covid-2026-2027-circolare-ministeriale-4398-01-10-2026.pdf': 'https://drive.google.com/uc?export=download&id=1KPbLkJhts0UToaDrd-zK-jE7DtF1VfXN',
   '/colleghi/allegati/covid-2026-2027-nota-regione-toscana-05-10-2026.pdf': 'https://drive.google.com/uc?export=download&id=1nZU7IIpntuRwLKOOFXDamGhGgs9aViBJ',
   '/colleghi/allegati/covid-2026-2027-RCP-Comirnaty-XFG.pdf': 'https://drive.google.com/uc?export=download&id=1mkMpT1IIsU_Ny4PXJXCdQZgkD45343D9',
+  '/colleghi/comunicazioni/nao-doac-appropriatezza-prescrittiva-15-12-2026.pdf': 'https://drive.google.com/uc?export=download&id=1UAXaTzsmha8rwJJfwq7pgjzyx4KkMDyR',
   '/colleghi/modulistica/accessi-vascolari-consenso-informato.pdf': 'https://drive.google.com/uc?export=download&id=1e0vJnERKd-yR0l8uW5IJh_4pt4Naq4OW',
   '/colleghi/modulistica/accessi-vascolari-scheda-pre-procedura.pdf': 'https://drive.google.com/uc?export=download&id=1O6WrHxkqG1XEqCazL1nD_RaNK5UYyUA_',
   '/colleghi/modulistica/ausili-elenco-2b-pa-dgam-002.pdf': 'https://drive.google.com/uc?export=download&id=1UQ9JA43yceltdwt1s7B95jkVnPSXjP67',

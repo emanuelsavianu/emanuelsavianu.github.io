@@ -2,6 +2,18 @@
  "versione": "2026-11-06",
  "voci": [
   {
+   "id": "comunicazioni-ufficiali-2026",
+   "titolo": "Comunicazioni ufficiali 2026",
+   "sub": "INPS · AIFA · Ministero · Ordini",
+   "desc": "Raccolta verificata delle comunicazioni 2026 per la medicina generale, in ordine cronologico, con sintesi e link alle fonti ufficiali.",
+   "href": "comunicazioni-2026.html",
+   "area": "strumenti",
+   "tag": [],
+   "kw": "comunicazioni circolari note",
+   "icona": "fa-book-open",
+   "tipo": "page"
+  },
+  {
    "id": "risorse-informative",
    "titolo": "Risorse informative e manualistica",
    "sub": "22 PDF · manuali Millewin, moduli, procedure",
