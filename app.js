@@ -1,7 +1,7 @@
 import { CONFIG } from './config.js?v=20261005a';
 // Markup della barra condiviso con tools/prerender-nav.mjs: una sola fonte di
 // verità per il render client e per il pre-render statico (vedi chrome.js).
-import { isPatientSection, siteNavInnerHTML, siteNoticesHTML, floatingFaqHTML } from './chrome.js?v=20261126b';
+import { isPatientSection, siteNavInnerHTML, siteNoticesHTML, floatingFaqHTML } from './chrome.js?v=20261227a';
 
 // Config esposta alle pagine con script classici (es. /international/), che
 // non possono importare il modulo ES: unica fonte di verità per i recapiti.
@@ -307,7 +307,7 @@ export const translations = {
         item_when_3: "Per informazioni sui servizi sanitari della zona.",
         when_not_call_116117: "❌ QUANDO NON CHIAMARE IL 116 117:",
         item_not_emergency: "<strong>Emergenze gravi:</strong> Chiama subito il <strong>112</strong>.",
-        item_not_booking: "<strong>Per prenotare esami o visite:</strong> Chiama il CUP (<strong>800 575 575</strong>) o vai in farmacia.",
+        item_not_booking: "<strong>Per prenotare esami o visite:</strong> Chiama il CUP Arezzo (<strong>0575 379100</strong>, fisso e cellulare, lun–sab 08:00–18:00) o vai in farmacia.",
         aside_116117_prompt: "Segreteria chiusa o non risponde? Non trovi il medico?",
         aside_116117_sub: "Numero gratuito, sempre attivo 24 ore su 24",
 
@@ -510,8 +510,9 @@ export const translations = {
         // Orari dello studio/segreteria: gli stessi di CONFIG.SCHEDULE, riempiti a runtime
         // da applyHours() (data-hours-week) — vedi NEEDS_EMANUEL: quale orario va dove.
         intl_info_studio_h_l: 'Orari dello studio e della segreteria',
-        intl_info_hours_v: 'Martedì e giovedì, 10:00–12:00. Lunedì, mercoledì e venerdì, 16:00–18:00. Visite solo su appuntamento.',
-        intl_info_phone_l: 'Telefono consulti privati',
+        intl_info_hours_v: 'Mar/Gio 10:00–12:00 · Lun/Mer/Ven 16:00–18:00 (su appuntamento).',
+        intl_info_phone_l: 'Segreteria ed email',
+        intl_call_note: 'Inviare email a segreteria@savianu.it o chiamare la segreteria negli orari di apertura.',
         intl_info_langs_l: 'Lingue',
         intl_info_langs_v: 'English · Italiano',
         intl_ssn_note: "I residenti internazionali in Italia non sono automaticamente iscritti al Servizio Sanitario Nazionale (SSN). La visita privata è una delle opzioni di cura mentre si definiscono residenza, iscrizione al SSN o un soggiorno di breve durata — lo studio può inoltre spiegare cosa comporta l'iscrizione al SSN.",
@@ -679,7 +680,7 @@ export const translations = {
         item_when_3: "For information about local health services.",
         when_not_call_116117: "❌ WHEN NOT TO CALL 116 117:",
         item_not_emergency: "<strong>Serious emergencies:</strong> Call <strong>112</strong> immediately.",
-        item_not_booking: "<strong>To book exams or visits:</strong> Call CUP (<strong>800 575 575</strong>) or go to a pharmacy.",
+        item_not_booking: "<strong>To book exams or visits:</strong> Call CUP Arezzo (<strong>0575 379100</strong>, landline &amp; mobile, Mon–Sat 08:00–18:00) or go to a pharmacy.",
         aside_116117_prompt: "Office closed or unreachable? Can't find your doctor?",
         aside_116117_sub: "Free, 24/7 service",
 
@@ -875,8 +876,9 @@ export const translations = {
         intl_info_address_l: 'Studio',
         intl_info_hours_l: 'Private consultation hours',
         intl_info_studio_h_l: 'Practice and front-desk hours',
-        intl_info_hours_v: 'Tuesday and Thursday, 10:00–12:00. Monday, Wednesday and Friday, 16:00–18:00. Visits by appointment.',
-        intl_info_phone_l: 'Phone (private consultations)',
+        intl_info_hours_v: 'Tue/Thu 10:00–12:00 · Mon/Wed/Fri 16:00–18:00 (by appointment).',
+        intl_info_phone_l: 'Front desk & email',
+        intl_call_note: 'Email segreteria@savianu.it or call the front desk during opening hours.',
         intl_info_langs_l: 'Languages',
         intl_info_langs_v: 'English · Italiano',
         intl_ssn_note: 'International residents in Italy are not automatically enrolled in the national health service (SSN). A private consultation is one option for care while residency, SSN registration, or a short-term stay is being sorted out — and the practice can explain what SSN registration would involve.',
@@ -1200,7 +1202,13 @@ export function closeDoctolibModal() {
 
 function openDoctolibModal() {
     const modal = document.getElementById('doctolib-modal');
-    if (!modal || modal.style.display === 'flex') return;
+    if (!modal) return;
+    // Inline non-blocking banner (audit 2026-12-27 F03): already visible in flow.
+    if (modal.classList.contains('notice-banner')) {
+        modal.style.display = 'block';
+        return;
+    }
+    if (modal.style.display === 'flex') return;
     lastFocusedEl = document.activeElement;
     modal.style.display = 'flex';
 

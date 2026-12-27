@@ -23,7 +23,7 @@ Medico di Medicina Generale (SSN) ad Arezzo.
 
 - **Emergenze mediche:** Numero Unico **112**
 - **Assistenza sanitaria non urgente (Guardia Medica):** **116 117** — numero gratuito, attivo 24h. Per consigli medici quando il medico non c'è, di notte/weekend/festivi, informazioni sui servizi sanitari del territorio.
-  - NON chiamare il 116 117 per emergenze gravi (chiama 112) né per prenotare esami/visite (CUP 800 575 575 o farmacia).
+  - NON chiamare il 116 117 per emergenze gravi (chiama 112) né per prenotare esami/visite (CUP Arezzo 0575 379100 o farmacia).
 
 ## Certificati INPS
 

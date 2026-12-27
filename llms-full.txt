@@ -8,7 +8,7 @@
 - Orari ambulatorio: lunedì–venerdì 09:30–12:30 e 16:00–19:00; sabato e domenica chiuso.
 - Indirizzo: Studio Medico Ippocrate, Piazza Saione 3, 52100 Arezzo (AR), Italia.
 - Segreteria: 0575 910 904 (raggiungibile negli orari di ambulatorio) — email: segreteria@savianu.it.
-- Prenotazioni online su Doctolib: https://tinyurl.com/Savianu.
+- Prenotazioni online su Doctolib: https://prenota.savianu.it/.
 - Emergenze (pericolo di vita): 112, Numero Unico di Emergenza.
 - Urgenze non emergenziali fuori dagli orari di ambulatorio: 116 117, Continuità Assistenziale (ex Guardia Medica).
 - Il Dottore riceve solo su appuntamento, per garantire tempi di attesa ragionevoli.
@@ -39,7 +39,7 @@
 - L'impegnativa (ricetta SSN per prestazione specialistica) autorizza visite ed esami a carico del SSN; dal 2015 le ricette sono progressivamente digitali e si riceve il numero NRE.
 - Le impegnative SSN hanno una validità di 30 giorni dalla data di emissione per effettuare la prenotazione; se scade, il medico deve riemetterla.
 - Classi di priorità: U urgente (entro 72 ore), B breve (entro 10 giorni), D differibile (entro 30 giorni per le visite, 60 per la diagnostica), P programmabile (entro 120 giorni).
-- Prenotazione al CUP di Arezzo: telefono 800 001 100 (numero verde gratuito, lun–ven 08:00–18:00, sab 08:00–13:00), online su prenotaonline.toscana.it con SPID o CNS (disponibile 24h), sportello in Via Curtatone 54, Arezzo (lun–ven 08:00–13:00), o presso le farmacie aderenti (FarmaCUP).
+- Prenotazione al CUP di Arezzo: numero unico 0575 379100 (fisso e cellulare, lun–sab 08:00–18:00; ex numero verde 800 575 800 da rete fissa), online su prenota.sanita.toscana.it con SPID o CNS (disponibile 24h), sportello in Via Curtatone 54, Arezzo (lun–ven 08:00–13:00), o presso le farmacie aderenti (FarmaCUP).
 - Per prenotare servono: tessera sanitaria (codice fiscale), numero NRE dell'impegnativa e codice esenzione ticket se dovuto. In caso di impossibilità, disdire entro 48 ore.
 - Garanzia dei tempi massimi di attesa: se il CUP non ha disponibilità nei tempi della classe di priorità, si ha diritto a essere inseriti in una struttura alternativa (pubblica o privata accreditata) senza costi aggiuntivi.
 

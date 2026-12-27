@@ -46,10 +46,11 @@ function walk(dir, out = []) {
   return out;
 }
 
-// Righe coperte dai blocchi token di styles.css (:root e body.dark-mode).
+// Righe coperte dai blocchi token di styles.css (:root, body.dark-mode e
+// fallback @media (prefers-color-scheme: dark) :root:not(.light-mode)).
 function tokenLineRanges(text) {
   const ranges = [];
-  const re = /(^|\n)(:root|body\.dark-mode)\s*\{/g;
+  const re = /(^|\n)[ \t]*(:root(?::not\(\.light-mode\))?|body\.dark-mode)\s*\{/g;
   let m;
   while ((m = re.exec(text))) {
     const start = m.index + (m[1] ? 1 : 0);

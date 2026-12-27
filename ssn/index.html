@@ -36,14 +36,16 @@
     <meta property="og:site_name" content="Studio Medico Ippocrate">
     <meta property="og:title" content="Pazienti | Dott. Emanuel Savianu — Medico di Famiglia Arezzo">
     <meta property="og:description" content="Area Pazienti del Dott. Emanuel Savianu, Medico SSN ad Arezzo. Prenota su Doctolib, richiedi ricette e certificati, consulta FAQ, esenzioni e guide.">
-    <meta property="og:image" content="https://savianu.it/assets/bronzelogo.png">
+    <meta property="og:image" content="https://savianu.it/assets/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://savianu.it/ssn/">
     <meta name="twitter:title" content="Pazienti | Dott. Emanuel Savianu — Medico di Famiglia Arezzo">
     <meta name="twitter:description" content="Area Pazienti del Dott. Emanuel Savianu, Medico SSN ad Arezzo. Prenota su Doctolib, richiedi ricette e certificati, consulta FAQ, esenzioni e guide.">
-    <meta name="twitter:image" content="https://savianu.it/assets/bronzelogo.png">
+    <meta name="twitter:image" content="https://savianu.it/assets/og-card.png">
 
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <link rel="preload" href="../assets/fonts/montserrat-var-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -59,43 +61,7 @@
     document.documentElement.classList.add('dark-mode');
 }catch(e){}})();
 </script>
-    <link rel="stylesheet" href="../styles.css?v=20261126b">
-
-    <!-- Lenis smooth scroll (self-hosted, offline-first) -->
-    <script type="module">
-      import Lenis from '/assets/lenis/lenis.mjs';
-      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!prefersReduced) {
-        const lenis = new Lenis({
-          duration: 2.0,
-          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-          smoothWheel: true,
-          wheelMultiplier: 1.5,
-          touchMultiplier: 2.5
-        });
-        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
-        requestAnimationFrame(raf);
-        window.lenis = lenis;
-      }
-      document.addEventListener('click', (e) => {
-        const anchor = e.target.closest('a[href^="#"]');
-        if (anchor) {
-          const href = anchor.getAttribute('href');
-          if (href.length > 1) {
-            const target = document.querySelector(href);
-            if (target) {
-              e.preventDefault();
-              if (window.lenis) {
-                window.lenis.scrollTo(target, { offset: 0 });
-              } else {
-                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
-              target.focus({ preventScroll: true });
-            }
-          }
-        }
-      });
-    </script>
+    <link rel="stylesheet" href="../styles.css?v=20261227a">
 
     <!-- Scroll Reveal (IntersectionObserver, offline-first) -->
     <script type="module" src="/assets/scroll-reveal.js"></script>
@@ -202,18 +168,18 @@
     <nav class="lang-switch" aria-label="Lingua e controlli pagina"><button onclick="setLanguage('it')" class="lang-btn active" id="btn-it" aria-pressed="true">ITA</button><span class="lang-separator" aria-hidden="true">|</span><button onclick="setLanguage('en')" class="lang-btn" id="btn-en" aria-pressed="false">ENG</button><span class="lang-separator" aria-hidden="true">|</span><button onclick="toggleDarkMode()" class="lang-btn" id="btn-dark" title="Toggle Dark Mode" aria-label="Attiva/Disattiva Tema Scuro"><i class="fas fa-moon" aria-hidden="true"></i></button></nav><header role="banner"><div class="header-content"><div class="brand-wrap"><img class="brand-logo" src="../assets/bronzelogo-192.png" alt="Studio Medico Ippocrate" width="96" height="96" decoding="async"><div class="brand-text"><div class="brand-name">Dott. Emanuel Savianu</div><p class="brand-tagline" data-i18n="header_subtitle">Medico di Medicina Generale - Arezzo</p><a href="tel:+390575910904" class="btn-telefono-header"><i class="fas fa-phone-alt" aria-hidden="true"></i> <span data-i18n="header_phone_label">Segreteria:</span> 0575 910 904</a></div></div></div></header><nav class="site-nav" aria-label="Navigazione principale"><button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Apri il menu di navigazione"><i class="fas fa-bars" aria-hidden="true"></i></button><ul class="nav-menu" id="site-nav-menu"><li><a href="../" data-i18n="nav_home">Home</a></li><li><a href="../ssn/" data-i18n="nav_ssn" aria-current="page">Pazienti</a></li><li><a href="../privati/" data-i18n="nav_privati">Consulti e certificati INPS</a></li><li><a href="../colleghi/" data-i18n="nav_colleghi">Colleghi</a></li><li><a href="../ssn/faq.html" data-i18n="nav_faq">FAQ</a></li><li class="nav-cta"><a href="../international/" data-i18n="nav_international">International Patients</a></li></ul></nav>
 </site-nav>
 
-<div id="doctolib-modal" class="modal-overlay">
-    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="doctolib-modal-title">
-        <h2 id="doctolib-modal-title" data-i18n="doctolib_modal_title">Avviso Importante</h2>
-        <p class="modal-subtitle">STUDIO MEDICO IPPOCRATE</p>
-        <div class="modal-text" data-i18n="doctolib_modal_text">Gentili Pazienti...</div>
-        <button class="btn-accept" onclick="closeDoctolibModal()" data-i18n="doctolib_modal_btn">Ho letto</button>
-    </div>
-</div>
-
 <div class="container">
 
         <main role="main" id="main-content">
+
+        <aside id="doctolib-modal" class="notice-banner" aria-labelledby="doctolib-modal-title">
+            <div class="notice-banner__head">
+                <h2 id="doctolib-modal-title" data-i18n="doctolib_modal_title">Avviso Importante</h2>
+                <button type="button" class="notice-banner__close" onclick="closeDoctolibModal()" aria-label="Chiudi avviso">&times;</button>
+            </div>
+            <div class="modal-text" data-i18n="doctolib_modal_text">Il Dott. Savianu visita solo su appuntamento. Si prega di prenotare tramite Doctolib o chiamare la segreteria allo 0575 910 904. Per emergenze: 112. Guardia Medica 24h: 116 117.</div>
+            <button type="button" class="btn-accept" onclick="closeDoctolibModal()" data-i18n="doctolib_modal_btn">Ho letto</button>
+        </aside>
 
         <nav class="breadcrumb-bar" aria-label="Breadcrumb">
             <a href="../"><i class="fas fa-arrow-left" aria-hidden="true"></i> Home</a>
@@ -221,7 +187,7 @@
             <span>Pazienti</span>
         </nav>
 
-        <h1 class="section-title">Pazienti</h1>
+        <h1 class="section-title" data-i18n="nav_ssn">Pazienti</h1>
         <p style="color: var(--text-medium); margin-bottom: 4px;" data-i18n="header_subtitle">Medico di Medicina Generale - Arezzo</p>
 
         <section id="booking-section" class="card reveal" aria-labelledby="booking-title">
@@ -244,7 +210,7 @@
             </div>
 
             <div style="margin-top:30px;">
-                <a href="../privati/" target="_blank" rel="noopener noreferrer" class="btn-cal-service privata">
+                <a href="../privati/" class="btn-cal-service privata">
                     <div class="cal-icon-wrapper"><i class="fas fa-user-tie"></i></div>
                     <div class="cal-text">
                         <h3 data-i18n="cal_privata_title">Consulenze e visite private (non sono un assistito)</h3>
@@ -255,8 +221,8 @@
 
             <div class="privacy-notice" style="margin-top: 30px;">
                 <p><i class="fas fa-info-circle" aria-hidden="true" style="color: var(--accent);"></i> <span data-i18n="privacy_notice_text">Leggi l'informativa privacy.</span></p>
-                <a href="../privacy.html" target="_blank" rel="noopener noreferrer">
-                    <span data-i18n="privacy_notice_link">Informativa Trattamento Dati</span> <i class="fas fa-external-link-alt" aria-hidden="true" style="font-size: 0.8rem;"></i>
+                <a href="../privacy.html">
+                    <span data-i18n="privacy_notice_link">Informativa Trattamento Dati</span>
                 </a>
             </div>
         </section>
@@ -320,7 +286,7 @@
         
         <section class="card reveal">
             <div style="text-align: center;">
-                <a href="../privati/" target="_blank" rel="noopener noreferrer" class="btn-main faq-banner-btn" style="background: var(--accent); color: var(--primary); border-color: var(--primary);">
+                <a href="../privati/" class="btn-main faq-banner-btn" style="background: var(--accent); color: var(--primary); border-color: var(--primary);">
                     <i class="fas fa-file-medical"></i>
                     <span data-i18n="cert_inps_btn">Sei qui per un certificato per l'INPS? Premi qui</span>
                 </a>
@@ -372,7 +338,7 @@
                     <p style="font-size: 1.05rem; font-weight: 700; margin-bottom: 10px; color: var(--danger);" data-i18n="when_not_call_116117">❌ QUANDO NON CHIAMARE IL 116 117:</p>
                     <ul style="margin-left: 18px; color: var(--text-medium); line-height: 1.7; font-size: 0.95rem;">
                         <li style="margin-bottom: 6px;" data-i18n="item_not_emergency"><strong>Emergenze gravi:</strong> Chiama subito il <strong>112</strong>.</li>
-                        <li data-i18n="item_not_booking"><strong>Per prenotare esami o visite:</strong> Chiama il CUP (<strong>800 575 575</strong>) o vai in farmacia.</li>
+                        <li data-i18n="item_not_booking"><strong>Per prenotare esami o visite:</strong> Chiama il CUP Arezzo (<strong>0575 379100</strong>, fisso e cellulare, lun–sab 08:00–18:00) o vai in farmacia.</li>
                     </ul>
                 </div>
             </div>
@@ -448,7 +414,7 @@
     <button class="sw-toast-btn" id="sw-update-btn" data-i18n="sw_update_now">Aggiorna ora</button>
 </div>
 
-<script type="module" src="../app.js?v=20261126b"></script>
+<script type="module" src="../app.js?v=20261227a"></script>
 
 </body>
 </html>

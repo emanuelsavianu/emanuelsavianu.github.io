@@ -4,7 +4,7 @@ Certificatore Telematico INPS · Libera Professione
 
 Il Dott. Emanuel Savianu, **Certificatore Telematico INPS autorizzato**, rilascia il nuovo **Certificato Medico Introduttivo** necessario per la domanda di invalidità civile, Legge 104 e accompagnamento ad Arezzo e provincia (D.Lgs. 62/2024). Esperienza come medico di categoria ANMIC nelle commissioni medico-legali.
 
-- **Telefono dedicato:** 0575 171 3428
+- **Segreteria:** 0575 910 904 (chiamare negli orari di apertura) · email: segreteria@savianu.it
 - **Indirizzo:** Piazza Saione 3, Arezzo
 - **Prenotazione:** visita in studio o calendario disponibilità online
 

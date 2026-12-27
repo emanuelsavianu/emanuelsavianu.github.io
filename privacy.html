@@ -20,11 +20,13 @@
     <meta property="og:title" content="Privacy Policy | Dott. Emanuel Savianu">
     <meta property="og:description" content="Informativa privacy (GDPR) del sito savianu.it: dati trattati, finalità, servizi esterni e diritti dell'interessato.">
     <meta property="og:url" content="https://savianu.it/privacy.html">
-    <meta property="og:image" content="https://savianu.it/assets/bronzelogo.png">
+    <meta property="og:image" content="https://savianu.it/assets/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Privacy Policy | Dott. Emanuel Savianu">
     <meta name="twitter:description" content="Informativa privacy (GDPR) del sito savianu.it: dati trattati, finalità, servizi esterni e diritti dell'interessato.">
-    <meta name="twitter:image" content="https://savianu.it/assets/bronzelogo.png">
+    <meta name="twitter:image" content="https://savianu.it/assets/og-card.png">
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -58,7 +60,16 @@
     document.documentElement.classList.add('dark-mode');
 }catch(e){}})();
 </script>
-    <link rel="stylesheet" href="styles.css?v=20261126b">
+    <meta name="theme-color" content="#1a2f4c">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="/assets/pwa-icon-192.png">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="preload" href="assets/fonts/montserrat-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/cormorant-garamond-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fontawesome/webfonts/fa-solid-900.subset.woff2?v=4" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/fontawesome/css/solid.subset.css">
+    <link rel="stylesheet" href="styles.css?v=20261227a">
 
     <style>
         /* Pagina legale: solo layout e callout. Tipografia e colori arrivano da
@@ -109,7 +120,7 @@
     </div>
 
     <div class="box">
-        <strong>Statistiche e cookie:</strong> Questo sito non fa uso di cookie di profilazione né di strumenti di tracciamento invasivi. Le statistiche di navigazione sono raccolte in forma <strong>aggregata e anonima</strong> (Cloudflare Web Analytics) e non consentono di identificare l'utente, nel rispetto del Regolamento UE 2016/679 (GDPR).
+        <strong>Statistiche e cookie:</strong> Questo sito non imposta cookie di profilazione né strumenti di tracciamento lato client. Eventuali statistiche di accesso generate dall'infrastruttura di hosting/CDN (GitHub Pages / Cloudflare) sono raccolte in forma aggregata e tecnica, senza identificare il singolo utente, nel rispetto del Regolamento UE 2016/679 (GDPR).
     </div>
 
     <h2>1. Titolare del Trattamento</h2>
@@ -185,7 +196,7 @@
             <p>© <span id="current-year">2026</span> - Dott. Emanuel Savianu</p>
         </footer>
     </site-footer>
-<script type="module" src="app.js?v=20261126b"></script>
+<script type="module" src="app.js?v=20261227a"></script>
     <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 
 </body>

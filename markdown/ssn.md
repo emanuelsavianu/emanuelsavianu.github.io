@@ -26,7 +26,7 @@ Medico di Medicina Generale - Arezzo.
 - **Emergenze:** Numero Unico **112**
 - **Assistenza sanitaria non urgente (Guardia Medica):** **116 117**, numero gratuito 24h
   - Chiama per consigli medici quando il medico non c'è, per la Guardia Medica (notte/weekend/festivi), per info sui servizi sanitari locali.
-  - NON chiamare per emergenze gravi (112) né per prenotare esami/visite (CUP 800 575 575 o farmacia).
+  - NON chiamare per emergenze gravi (112) né per prenotare esami/visite (CUP Arezzo 0575 379100 o farmacia).
 
 ## Certificati INPS
 

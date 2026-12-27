@@ -59,7 +59,7 @@ Il paziente accede al II livello **esclusivamente su invio del MMG** (salvo acce
 - **Esami di laboratorio di routine**, comprensivi di vitamina B12, acido folico, ormoni tiroidei, esame tossicologico, lue e HIV-AIDS.
 - **Valutazione cardiovascolare:** ECG ed eventuale ecocolordoppler TSA.
 - **Neuroimaging:** TAC cranio senza mezzo di contrasto.
-- **Richiesta CUP** di visita geriatrica o neurologica con la dicitura esatta «PRIMA VISITA c/o CDCD» (CUP 800 575 800 da rete fissa, 0575 379100 da cellulare).
+- **Richiesta CUP** di visita geriatrica o neurologica con la dicitura esatta «PRIMA VISITA c/o CDCD» (CUP Arezzo 0575 379100 da fisso e cellulare, lun–sab 08:00–18:00).
 - **Relazione di accompagnamento** con tutte le informazioni raccolte, la storia clinica e le comorbilità.
 
 #### Indicatori di monitoraggio (rilevazione annuale)

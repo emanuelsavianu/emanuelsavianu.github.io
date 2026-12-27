@@ -24,14 +24,14 @@ export const CONFIG = {
             href: 'tel:+390575910904'
         },
         private: {
-            label: 'Telefono consulti privati',
-            labelEn: 'Private consultations',
-            display: '0575 171 3428',
-            href: 'tel:+3905751713428'
+            label: 'Segreteria',
+            labelEn: 'Front desk',
+            display: '0575 910 904',
+            href: 'tel:+390575910904'
         },
         email: {
             secretariat: 'segreteria@savianu.it',
-            private: 'private@savianu.it',
+            private: 'segreteria@savianu.it',
             personal: 'emanuel@savianu.it'
         }
     },

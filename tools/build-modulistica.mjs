@@ -38,8 +38,8 @@ const OUT = join(DIR, 'index.html');
 const CHECK = process.argv.includes('--check');
 
 const URL_PAGE = 'https://savianu.it/colleghi/modulistica/';
-const STYLES_V = '20261126b';
-const APP_V = '20261126b';
+const STYLES_V = '20261227a';
+const APP_V = '20261227a';
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -168,14 +168,16 @@ const html = `<!DOCTYPE html>
     <meta property="og:site_name" content="Studio Medico Ippocrate">
     <meta property="og:title" content="Modulistica per MMG e PLS | Dott. Savianu">
     <meta property="og:description" content="${esc(data.descrizione)}">
-    <meta property="og:image" content="https://savianu.it/assets/bronzelogo.png">
+    <meta property="og:image" content="https://savianu.it/assets/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="${URL_PAGE}">
     <meta name="twitter:title" content="Modulistica per MMG e PLS | Dott. Savianu">
     <meta name="twitter:description" content="${esc(data.descrizione)}">
-    <meta name="twitter:image" content="https://savianu.it/assets/bronzelogo.png">
+    <meta name="twitter:image" content="https://savianu.it/assets/og-card.png">
 
     <meta name="theme-color" content="#1a2f4c">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -339,7 +341,7 @@ const html = `<!DOCTYPE html>
         <div class="mod-toolbar">
             <label class="mod-search" for="mod-q">
                 <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
-                <input id="mod-q" type="search" placeholder="Cerca un modulo, un ente, una parola chiave…" autocomplete="off">
+                <input id="mod-q" type="search" aria-label="Cerca un modulo per nome, ente o parola chiave" placeholder="Cerca un modulo, un ente, una parola chiave…" autocomplete="off">
             </label>
             <span class="mod-count" id="mod-count" aria-live="polite">${totale} documenti</span>
         </div>

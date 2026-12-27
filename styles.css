@@ -27,6 +27,7 @@
     --color-success: #166534;
     --color-focus: #7a5c2e;
     --color-shadow: rgba(26, 47, 76, 0.12);
+    --on-brand: #f6f1e7;
 
     /* ---- Legacy aliases (used by page inline styles) ---- */
     --primary: var(--color-brand);
@@ -97,6 +98,7 @@ body.dark-mode {
     --color-border: #285078;
     --color-focus: #e0b976;
     --color-shadow: rgba(0, 0, 0, 0.6);
+    --on-brand: #f6f1e7;
 
     --primary: var(--color-brand);
     --primary-dark: var(--color-brand-dark);
@@ -118,6 +120,27 @@ body.dark-mode {
     --placeholder: #94a3b8;
     --shadow-md: 0 8px 24px var(--color-shadow);
     --focus-ring: 3px solid var(--color-focus);
+}
+
+/* Fallback no-JS per il primo paint scuro: rispetta prefers-color-scheme
+   quando lo script pre-CSS non e' ancora stato eseguito o JS e' disattivato. */
+@media (prefers-color-scheme: dark) {
+    :root:not(.light-mode) {
+        --color-brand: #1f3659;
+        --color-brand-dark: #e0b976;
+        --color-brand-light: #2a4a73;
+        --color-accent: #e0b976;
+        --color-accent-strong: #e0b976;
+        --color-bg: #0a1628;
+        --color-bg-alt: #11223a;
+        --color-text: #f3efe6;
+        --color-text-muted: #cbd5e1;
+        --color-surface: #162438;
+        --color-border: #285078;
+        --color-focus: #e0b976;
+        --color-shadow: rgba(0, 0, 0, 0.6);
+        --on-brand: #f6f1e7;
+    }
 }
 
 /* Dark mode lang-btn: inactive = cream (on solid navy pill), active = bright gold */
@@ -1022,7 +1045,48 @@ body.dark-mode .badge-closed { background: #3a1a1e; color: #f08090; border-color
 body.dark-mode .doctolib-cta { background: var(--bg-gradient-2); color: var(--text-dark); }
 body.dark-mode .doctolib-cta:hover { color: var(--text-dark); }
 
-/* --- DOCTOLIB MODAL --- */
+/* --- DOCTOLIB NOTICE (non-blocking inline banner on /ssn/) --- */
+.notice-banner {
+    background: var(--color-surface);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--accent);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    margin: 0 0 22px;
+    color: var(--text-dark);
+}
+.notice-banner__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+.notice-banner__head h2 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    color: var(--primary);
+}
+body.dark-mode .notice-banner__head h2 { color: var(--accent); }
+.notice-banner__close {
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-dark);
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.notice-banner__close:hover { border-color: var(--accent); color: var(--accent-text); }
+.notice-banner .modal-text { font-size: 0.92rem; line-height: 1.55; margin-bottom: 14px; }
+.notice-banner .modal-link { color: var(--accent-text); font-weight: 700; text-decoration: underline; }
+.notice-banner .btn-accept { padding: 10px 22px; font-size: 0.92rem; }
+
+/* --- DOCTOLIB MODAL (fallback overlay if used) --- */
 .modal-overlay {
     position: fixed;
     top: 0;
@@ -1030,11 +1094,11 @@ body.dark-mode .doctolib-cta:hover { color: var(--text-dark); }
     width: 100%;
     height: 100%;
     background: rgba(26,47,76,0.85);
-    z-index: 2000;
+    z-index: 10000;
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: 20px 20px 90px;
 }
 .modal-content {
     background: var(--white);
@@ -1734,10 +1798,7 @@ site-nav, site-footer { display: block; align-self: stretch; }
 .nav-menu .nav-cta a { background: var(--accent); color: #17202e; font-weight: 700; }
 .nav-menu .nav-cta a:hover { background: #d2ac6b; color: #17202e; opacity: 1; }
 .nav-menu .nav-cta a[aria-current="page"] { color: #17202e; border-bottom-color: transparent; }
-/* La CTA esiste SOLO in inglese: in italiano la barra resta a cinque voci.
-   Pilotata dall'attributo lang del documento (impostato da setLanguage), quindi
-   vale anche per /international/ (lang="en" fisso) e per chi ha la preferenza EN. */
-html:not([lang^="en"]) .nav-menu .nav-cta { display: none; }
+/* International Patients CTA sempre visibile in tutte le lingue (decisione titolare 2026-12-27). */
 .nav-toggle {
     display: none; background: none; border: 1px solid rgba(255,255,255,0.35);
     color: var(--accent); border-radius: var(--radius-md);
@@ -3146,41 +3207,36 @@ body.ed {
 }
 .ed .nav-menu .nav-cta a:hover { background: var(--ed-brass-hi); color: #17202e; }
 .ed .nav-menu .nav-cta a[aria-current="page"] { color: #17202e; border-bottom-color: transparent; }
-@media (max-width: 1024px) {
-    /* Solo in INGLESE (dove la voce extra compare): ≤1024px la barra ed con le
-       etichette EN + CTA andrebbe a capo su due righe → collassa all'hamburger,
-       come fa la barra base sotto i 900px. In italiano la barra non cambia. */
-    html[lang^="en"] .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
-    html[lang^="en"] .nav-menu {
+@media (max-width: 1120px) {
+    /* Con 6 voci (incluso International Patients sempre visibile), sotto 1120px
+       la barra collassa all'hamburger per evitare doppie righe. */
+    .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+    .nav-menu {
         display: none; position: absolute; top: 100%; left: 0; right: 0;
         flex-direction: column; background: var(--primary-dark);
         border-top: 2px solid var(--accent); box-shadow: 0 8px 20px rgba(0,0,0,0.35);
         padding: 8px 12px 16px; gap: 0;
     }
-    html[lang^="en"] .nav-menu.open { display: flex; }
-    html[lang^="en"] .nav-menu a { display: block; padding: 14px 12px; font-size: 1rem; }
-    /* dark mode: --primary-dark diventa ORO, quindi il fondo del dropdown non
-       può venire da lì (stesso motivo della regola base più sopra). Le pagine
-       .ed hanno il proprio fondo (--ed-field) e sono escluse qui. */
-    html[lang^="en"] body.dark-mode:not(.ed) .nav-menu { background: var(--bg-gradient-2); }
-    html[lang^="en"] .ed .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
-    html[lang^="en"] .ed .nav-menu {
+    .nav-menu.open { display: flex; }
+    .nav-menu a { display: block; padding: 14px 12px; font-size: 1rem; }
+    body.dark-mode:not(.ed) .nav-menu { background: var(--bg-gradient-2); }
+    .ed .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+    .ed .nav-menu {
         display: none; position: absolute; top: 100%; left: 0; right: 0;
         flex-direction: column; background: var(--ed-field);
         border-top: 1px solid var(--ed-field-rule); box-shadow: 0 8px 20px rgba(0,0,0,0.35);
         padding: 8px 12px 16px; gap: 0;
     }
-    html[lang^="en"] .ed .nav-menu.open { display: flex; }
-    html[lang^="en"] .ed .nav-menu a { display: block; padding: 14px 12px; font-size: 0.9rem; }
-    html[lang^="en"] .ed .nav-menu .nav-cta { display: block; padding-inline: 12px; margin-top: 8px; }
-    html[lang^="en"] .ed .nav-menu .nav-cta a { display: block; text-align: center; padding: 14px 12px; }
+    .ed .nav-menu.open { display: flex; }
+    .ed .nav-menu a { display: block; padding: 14px 12px; font-size: 0.9rem; }
+    .ed .nav-menu .nav-cta { display: block; padding-inline: 12px; margin-top: 8px; }
+    .ed .nav-menu .nav-cta a { display: block; text-align: center; padding: 14px 12px; }
 }
-@media (min-width: 1025px) and (max-width: 1279px) {
-    /* Fra 1025 e 1279px la barra ed in inglese resta su una riga solo con
-       spaziature ridotte (etichette EN + CTA = ~1015px, qui ce ne sono ~945). */
-    html[lang^="en"] .ed .nav-menu a { padding-inline: 10px; letter-spacing: 0.12em; }
-    html[lang^="en"] .ed .nav-menu .nav-cta { padding-inline: 6px; }
-    html[lang^="en"] .ed .nav-menu .nav-cta a { padding: 10px 12px; letter-spacing: 0.06em; }
+@media (min-width: 1121px) and (max-width: 1279px) {
+    /* Fra 1121 e 1279px la barra con 6 voci resta su una riga con spaziature compatte. */
+    .ed .nav-menu a { padding-inline: 10px; letter-spacing: 0.10em; }
+    .ed .nav-menu .nav-cta { padding-inline: 6px; }
+    .ed .nav-menu .nav-cta a { padding: 10px 12px; letter-spacing: 0.06em; }
 }
 .ed .nav-toggle { border-color: var(--ed-field-rule); color: var(--ed-brass); }
 
@@ -4106,8 +4162,12 @@ body.dark-mode.ed .alert-emergency { background: rgba(246, 176, 176, 0.08); bord
     /* Pagine senza barra .ed: meno spazio sopra la pillola lingua */
     site-nav { padding-top: 8px; }
 
-    /* La riga dell'hamburger non occupa più una fascia propria */
-    site-nav > nav.site-nav {
+    /* La riga dell'hamburger non occupa più una fascia propria.
+       La specificità .ed site-nav > nav.site-nav è necessaria per battere
+       .ed .site-nav { background: var(--ed-field) } che altrimenti copriva
+       la barra ITA | ENG | tema sotto i 600px (audit 2026-12-27, F01). */
+    site-nav > nav.site-nav,
+    .ed site-nav > nav.site-nav {
         position: absolute;
         top: 5px;
         left: 0;
@@ -4116,9 +4176,11 @@ body.dark-mode.ed .alert-emergency { background: rgba(246, 176, 176, 0.08); bord
         min-height: 44px;
         padding: 0 8px;
         border-top: 0;
+        border-bottom: 0;
         background: transparent;
         pointer-events: none;
     }
+    .ed .lang-switch { position: relative; z-index: 40; }
     /* Il contenitore copre la riga ma non intercetta i click: solo il bottone
        e il menu aperto sono cliccabili. Il dropdown è ancorato alla barra
        (top: 100%), così non finisce sopra l'hamburger quando il banner
@@ -4134,8 +4196,8 @@ body.dark-mode.ed .alert-emergency { background: rgba(246, 176, 176, 0.08); bord
         right: 0;
     }
 
-    /* Hero .ed: primo blocco più vicino alla piega */
-    .ed-band__inner { padding-block: 22px clamp(24px, 4vw, 40px); }
+    /* Hero .ed: primo blocco più vicino alla piega, con respiro dalla barra fissa */
+    .ed-band__inner { padding-block: 20px clamp(28px, 4vw, 44px); }
 
     /* Azione primaria nella prima schermata: su desktop resta solo quella
        dentro la scheda Pazienti. */

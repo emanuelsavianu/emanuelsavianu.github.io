@@ -75,14 +75,22 @@ html[lang="ur"] body {
 }
 /* Il box di linea dei font non latini è molto più alto (2,1–2,5 em): con
    line-height 1,05–1,15 dei titoli le righe si sovrappongono. */
-html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3, html[lang="ur"] .site { line-height: 1.75; }
+html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3, html[lang="ur"] .site { line-height: 1.9; }
 html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3 { line-height: 1.45; }
 /* Il body urdu a 1,48 viene neutralizzato dai line-height fissi dei blocchi. */
+html[lang="ur"] .doctolib { align-items: flex-start; gap: 6mm; padding: 5mm; }
+html[lang="ur"] .doctolib .qr-box { flex: 0 0 28mm; gap: 2mm; }
+html[lang="ur"] .doctolib .qr-caption { line-height: 1.7; font-size: 7.4pt; }
+html[lang="ur"] .doctolib h2 { margin: 0 0 3mm; line-height: 1.85; }
+html[lang="ur"] .front-hero-text h1 { line-height: 1.95; margin: 0 0 3mm; }
+html[lang="ur"] .front-hero-text .sub { line-height: 1.85; }
 html[lang="ur"] .doctolib li,
 html[lang="ur"] .card-segreteria p,
 html[lang="ur"] .card-cert p,
 html[lang="ur"] .triage-row .t-desc,
-html[lang="ur"] .card-flat p { line-height: 1.6; }
+html[lang="ur"] .card-flat p { line-height: 1.85; }
+html[lang="ur"] .doctolib li { margin-bottom: 2mm; }
+html[lang="ur"] .sheet-header .studio { line-height: 1.65; }
 /* Niente tracking sulla scrittura corsiva. */
 html[lang="ur"] .lang-pill,
 html[lang="ur"] .doctolib h2,
