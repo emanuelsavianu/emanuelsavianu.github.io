@@ -5,7 +5,7 @@ description: Indirizzi, numeri, codici prescrittivi, orari e regole pratiche per
 
 # Note operative e contatti — MMG Arezzo
 
-> **Raccolta personale, non ufficiale.** Elenco di appunti operativi per l'uso di studio, NON un documento dell'Azienda USL Toscana Sud Est. Numeri, indirizzi e procedure cambiano: prima dell'uso verificare con l'ufficio di riferimento. Ultima revisione: 06/11/2026.
+> **Raccolta personale, non ufficiale.** Elenco di appunti operativi per l'uso di studio, NON un documento dell'Azienda USL Toscana Sud Est. Numeri, indirizzi e procedure cambiano: prima dell'uso verificare con l'ufficio di riferimento. Ultima revisione: 28/12/2026.
 
 Pagina completa: https://savianu.it/colleghi/note-operative.html
 
@@ -53,6 +53,7 @@ Pagina completa: https://savianu.it/colleghi/note-operative.html
 - **Radiologia interventistica:** cell **333 9185339**.
 - **GOM digerente:** per sospetta neoplasia dell'apparato digerente o metastasi epatiche da primitivo non noto, invio diretto al GOM — cell **333 3769161** (infermiera di percorso) e **gomsandonato.ar@uslsudest.toscana.it** — procedura in pagina Area Colleghi.
 - **Bombola di ossigeno:** «OSSIGENO*COMPR 200BAR 14LT VAL», cod. **038901296**.
+- **Tabella comparativa ossigeno gassoso:** 6.000 litri → OSSIGENO*COMPR 200BAR 27LT (barcode 039017102) · 3.000 litri → OSSIGENO*COMPR 200BAR 14LT (barcode 039017292) · 2.000 litri → OSSIGENO*COMPR 200BAR 10LT (nessun barcode nella tabella) · 1.500 litri → OSSIGENO*COMPR 200BAR 7LT (barcode 039017278) · 1.000 litri → OSSIGENO*COMPR 200BAR 5LT (barcode 039017266). [Immagine originale](https://savianu.it/colleghi/allegati/tabella-comparativa-ossigeno-gassoso.png)
 - **CPAP — acquisto e noleggio:** elenco di studio delle ditte (Sapio, Medigas, Vitalair, Linde) in [ditte per acquisto e noleggio CPAP (PDF)](https://drive.google.com/uc?export=download&id=1aUPvg5xkO1nUr7V13fxxbJVSQINHDDmG); prescrizione e fornitura secondo le indicazioni del TPC.
 
 ## Accessi e percorsi
@@ -86,7 +87,7 @@ Pagina completa: https://savianu.it/colleghi/note-operative.html
 - **8375** — immunofenotipo su sangue periferico.
 - **025** — sifilide: il codice giusto è quello che termina con 025.
 - **Tampone: KBA013 vaginale completo** · 6536 endocervicale completo · 6537 uretrale completo · 7304 vulvare.
-- **038901296** — bombola ossigeno OSSIGENO*COMPR 200BAR 14LT VAL.
+- **038901296** — bombola ossigeno OSSIGENO*COMPR 200BAR 14LT VAL; altre capacità e barcode nella tabella comparativa ossigeno gassoso.
 - **Medicazioni ferite:** Z96002 (avanzata semplice, estensione <10 cm²) · Z96003 (complessa, 10–25 cm² e/o limiti al derma) · Z96004 (complessa 25–80 cm² e/o fascia muscolare) · Z96005 (complessa >80 cm² e/o muscoloscheletrica) · Z96006 (complicata, involuzione fagedenica/infezione severa) · Z96007 (complicata con tecniche strumentali).
 - **Proteina S:** richiedere la denominazione «Proteina S totale».
 
