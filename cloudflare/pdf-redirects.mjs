@@ -1,17 +1,19 @@
 /**
  * GENERATO da tools/gen-pdf-redirects.mjs — non modificare a mano.
  *
- * Vecchi URL dei documenti scaricabili (64 voci): i file non sono
+ * Vecchi URL dei documenti scaricabili (66 voci): i file non sono
  * più nel repository GitHub ma su Google Drive, cartella «savianu.it-website-files».
  * Il worker risponde 301 verso Drive, così link in entrata, bookmark e
  * documenti indicizzati continuano a funzionare.
- * Fonte: pdf-drive-map.json (aggiornata 2026-12-17).
+ * Fonte: pdf-drive-map.json (aggiornata 2026-12-28).
  */
 
 export const PDF_REDIRECTS = {
   '/colleghi/allegati/covid-2026-2027-circolare-ministeriale-4398-01-10-2026.pdf': 'https://drive.google.com/uc?export=download&id=1KPbLkJhts0UToaDrd-zK-jE7DtF1VfXN',
   '/colleghi/allegati/covid-2026-2027-nota-regione-toscana-05-10-2026.pdf': 'https://drive.google.com/uc?export=download&id=1nZU7IIpntuRwLKOOFXDamGhGgs9aViBJ',
   '/colleghi/allegati/covid-2026-2027-RCP-Comirnaty-XFG.pdf': 'https://drive.google.com/uc?export=download&id=1mkMpT1IIsU_Ny4PXJXCdQZgkD45343D9',
+  '/colleghi/comunicazioni/adi-adp-attivazione-percorsi-domiciliari-23-12-2026.pdf': 'https://drive.google.com/uc?export=download&id=1U64WZ8kNam7ZXpZPvnknxoABkqZoPIBV',
+  '/colleghi/comunicazioni/adi-adp-pai-note-esplicative-23-12-2026.pdf': 'https://drive.google.com/uc?export=download&id=1YG6qaOk-8GbW7TZ8nD_F09fKo3YNIed5',
   '/colleghi/comunicazioni/nao-doac-appropriatezza-prescrittiva-15-12-2026.pdf': 'https://drive.google.com/uc?export=download&id=1UAXaTzsmha8rwJJfwq7pgjzyx4KkMDyR',
   '/colleghi/modulistica/accessi-vascolari-consenso-informato.pdf': 'https://drive.google.com/uc?export=download&id=1e0vJnERKd-yR0l8uW5IJh_4pt4Naq4OW',
   '/colleghi/modulistica/accessi-vascolari-scheda-pre-procedura.pdf': 'https://drive.google.com/uc?export=download&id=1O6WrHxkqG1XEqCazL1nD_RaNK5UYyUA_',
