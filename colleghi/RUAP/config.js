@@ -1,7 +1,7 @@
 const CONFIG = {
   // Bump this when you change doctors, assignments, or other config data
   // so existing users get prompted to update their localStorage
-  "configDataVersion": "2026-12-15T14:19:02Z",
+  "configDataVersion": "2026-12-28T13:58:55Z",
   "places": [
     "Guadagnoli",
     "Baldaccio",
@@ -95,7 +95,6 @@ const CONFIG = {
           "to": "2027-01-30"
         }
       ],
-      "monthlyBudget": 152,
       "aft": ""
     },
     {
@@ -167,9 +166,44 @@ const CONFIG = {
         {
           "from": "2026-12-17",
           "to": "2026-12-17"
+        },
+        {
+          "from": "2027-01-02",
+          "to": "2027-01-02"
+        },
+        {
+          "from": "2027-01-07",
+          "to": "2027-01-07"
+        },
+        {
+          "from": "2027-01-09",
+          "to": "2027-01-09"
+        },
+        {
+          "from": "2027-01-14",
+          "to": "2027-01-14"
+        },
+        {
+          "from": "2027-01-16",
+          "to": "2027-01-16"
+        },
+        {
+          "from": "2027-01-21",
+          "to": "2027-01-21"
+        },
+        {
+          "from": "2027-01-22",
+          "to": "2027-01-22"
+        },
+        {
+          "from": "2027-01-23",
+          "to": "2027-01-23"
+        },
+        {
+          "from": "2027-01-28",
+          "to": "2027-01-28"
         }
       ],
-      "monthlyBudget": 152,
       "aft": ""
     },
     {
@@ -221,9 +255,16 @@ const CONFIG = {
         {
           "from": "2026-12-03",
           "to": "2026-12-03"
+        },
+        {
+          "from": "2027-01-04",
+          "to": "2027-01-04"
+        },
+        {
+          "from": "2027-01-05",
+          "to": "2027-01-05"
         }
       ],
-      "monthlyBudget": 152,
       "aft": ""
     },
     {
@@ -315,9 +356,44 @@ const CONFIG = {
         {
           "from": "2026-12-29",
           "to": "2026-12-29"
+        },
+        {
+          "from": "2027-01-04",
+          "to": "2027-01-04"
+        },
+        {
+          "from": "2027-01-05",
+          "to": "2027-01-05"
+        },
+        {
+          "from": "2027-01-07",
+          "to": "2027-01-07"
+        },
+        {
+          "from": "2027-01-12",
+          "to": "2027-01-12"
+        },
+        {
+          "from": "2027-01-14",
+          "to": "2027-01-14"
+        },
+        {
+          "from": "2027-01-19",
+          "to": "2027-01-19"
+        },
+        {
+          "from": "2027-01-21",
+          "to": "2027-01-21"
+        },
+        {
+          "from": "2027-01-26",
+          "to": "2027-01-26"
+        },
+        {
+          "from": "2027-01-28",
+          "to": "2027-01-28"
         }
       ],
-      "monthlyBudget": 96,
       "aft": ""
     },
     {
@@ -327,7 +403,7 @@ const CONFIG = {
       "weeklyHours": 6,
       "isPool": false,
       "colorIndex": 4,
-      "preferredPlace": "Arezzo",
+      "preferredPlace": null,
       "availability": {
         "lun": {
           "mat": false,
@@ -381,6 +457,22 @@ const CONFIG = {
         {
           "from": "2026-12-08",
           "to": "2026-12-08"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        },
+        {
+          "from": "2027-01-02",
+          "to": "2027-01-02"
+        },
+        {
+          "from": "2027-01-29",
+          "to": "2027-01-29"
+        },
+        {
+          "from": "2027-01-30",
+          "to": "2027-01-30"
         }
       ],
       "aft": "",
@@ -389,8 +481,8 @@ const CONFIG = {
     {
       "id": "mqgp5xpe8eeqy",
       "name": "Dott. Bensi",
-      "patients": 1246,
-      "weeklyHours": 12,
+      "patients": 1250,
+      "weeklyHours": 6,
       "isPool": false,
       "colorIndex": 5,
       "preferredPlace": "Subbiano",
@@ -427,10 +519,13 @@ const CONFIG = {
         {
           "from": "2026-11-06",
           "to": "2026-11-06"
+        },
+        {
+          "from": "2027-01-13",
+          "to": "2027-01-13"
         }
       ],
-      "aft": "",
-      "monthlyBudget": 45
+      "aft": ""
     },
     {
       "id": "mqgp5xpe3wotk",
@@ -454,12 +549,12 @@ const CONFIG = {
           "pom": false
         },
         "gio": {
-          "mat": true,
-          "pom": false
-        },
-        "ven": {
           "mat": false,
           "pom": true
+        },
+        "ven": {
+          "mat": true,
+          "pom": false
         },
         "sab": {
           "mat": true
@@ -505,9 +600,32 @@ const CONFIG = {
         {
           "from": "2026-12-12",
           "to": "2026-12-12"
+        },
+        {
+          "from": "2027-01-04",
+          "to": "2027-01-04"
+        },
+        {
+          "from": "2027-01-05",
+          "to": "2027-01-05"
+        },
+        {
+          "from": "2027-01-06",
+          "to": "2027-01-06"
+        },
+        {
+          "from": "2027-01-07",
+          "to": "2027-01-07"
+        },
+        {
+          "from": "2027-01-08",
+          "to": "2027-01-08"
+        },
+        {
+          "from": "2027-01-09",
+          "to": "2027-01-09"
         }
       ],
-      "monthlyBudget": 152,
       "aft": ""
     },
     {
@@ -520,8 +638,8 @@ const CONFIG = {
       "preferredPlace": "M.S.Savino",
       "availability": {
         "lun": {
-          "mat": true,
-          "pom": false
+          "mat": false,
+          "pom": true
         },
         "mar": {
           "mat": true,
@@ -536,8 +654,8 @@ const CONFIG = {
           "pom": false
         },
         "ven": {
-          "mat": false,
-          "pom": true
+          "mat": true,
+          "pom": false
         },
         "sab": {
           "mat": true
@@ -561,7 +679,6 @@ const CONFIG = {
           "to": "2026-12-07"
         }
       ],
-      "monthlyBudget": 152,
       "aft": ""
     },
     {
@@ -586,7 +703,7 @@ const CONFIG = {
           "pom": true
         },
         "gio": {
-          "mat": true,
+          "mat": false,
           "pom": false
         },
         "ven": {
@@ -598,7 +715,6 @@ const CONFIG = {
         }
       },
       "unavailPeriods": [],
-      "monthlyBudget": 96,
       "aft": ""
     },
     {
@@ -666,15 +782,30 @@ const CONFIG = {
         {
           "from": "2026-12-24",
           "to": "2026-12-24"
+        },
+        {
+          "from": "2027-01-15",
+          "to": "2027-01-15"
+        },
+        {
+          "from": "2027-01-16",
+          "to": "2027-01-16"
+        },
+        {
+          "from": "2027-01-29",
+          "to": "2027-01-29"
+        },
+        {
+          "from": "2027-01-30",
+          "to": "2027-01-30"
         }
       ],
-      "monthlyBudget": 152,
       "aft": ""
     },
     {
       "id": "mrasudwdk87n",
       "name": "Olivieri",
-      "patients": 85,
+      "patients": 122,
       "weeklyHours": 38,
       "isPool": false,
       "colorIndex": 15,
@@ -704,7 +835,12 @@ const CONFIG = {
           "mat": true
         }
       },
-      "unavailPeriods": [],
+      "unavailPeriods": [
+        {
+          "from": "2027-01-22",
+          "to": "2027-01-22"
+        }
+      ],
       "aft": ""
     }
   ],
@@ -1143,7 +1279,99 @@ const CONFIG = {
     "2026-12-30_mat_Subbiano": "mqgp5xpe6gb6b",
     "2026-12-30_pom_M.S.Savino": "mqgp5xpeohiai",
     "2026-12-30_pom_Subbiano": "mqgp5xpekiw12",
-    "2026-12-31_mat_COT": "mqgp5xpe79zho"
+    "2026-12-31_mat_COT": "mqgp5xpe79zho",
+    "2027-01-04_mat_COT": "mqgp5xpev7h1m",
+    "2027-01-04_mat_M.S.Savino": "mqgp5xpec24f6",
+    "2027-01-04_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-04_pom_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-04_pom_Subbiano": "mrasudwdk87n",
+    "2027-01-07_mat_COT": "mrasudwdk87n",
+    "2027-01-07_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-07_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-07_pom_M.S.Savino": "mqgp5xpe79zho",
+    "2027-01-07_pom_Subbiano": "mqgp5xpec24f6",
+    "2027-01-08_mat_COT": "mqgp5xpe79zho",
+    "2027-01-08_mat_M.S.Savino": "mqgp5xpec24f6",
+    "2027-01-08_mat_Subbiano": "mqgp5xpev7h1m",
+    "2027-01-08_pom_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-08_pom_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-09_mat_COT": "mqgp5xpec24f6",
+    "2027-01-11_mat_COT": "mqgp5xpec24f6",
+    "2027-01-11_mat_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-11_mat_Subbiano": "mqgp5xpe79zho",
+    "2027-01-11_pom_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-11_pom_Subbiano": "mqgp5xpemfnc0",
+    "2027-01-12_mat_COT": "mrasudwdk87n",
+    "2027-01-12_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-12_mat_Subbiano": "mqgp5xpe8eeqy",
+    "2027-01-12_pom_M.S.Savino": "mqgp5xpec24f6",
+    "2027-01-12_pom_Subbiano": "mqgp5xpev7h1m",
+    "2027-01-13_mat_COT": "mqgp5xpev7h1m",
+    "2027-01-13_mat_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-13_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-13_pom_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-13_pom_Subbiano": "mqgp5xpekiw12",
+    "2027-01-14_mat_COT": "mrasudwdk87n",
+    "2027-01-14_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-14_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-14_pom_M.S.Savino": "mqgp5xpe79zho",
+    "2027-01-14_pom_Subbiano": "mqgp5xpec24f6",
+    "2027-01-15_mat_COT": "mqgp5xpev7h1m",
+    "2027-01-15_mat_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-15_mat_Subbiano": "mqgp5xpe79zho",
+    "2027-01-15_pom_M.S.Savino": "mqgp5xpemfnc0",
+    "2027-01-15_pom_Subbiano": "mrasudwdk87n",
+    "2027-01-18_mat_COT": "mqgp5xpe79zho",
+    "2027-01-18_mat_M.S.Savino": "mqgp5xpec24f6",
+    "2027-01-18_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-18_pom_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-18_pom_Subbiano": "mqgp5xpemfnc0",
+    "2027-01-19_mat_COT": "mqgp5xpehbrke",
+    "2027-01-19_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-19_mat_Subbiano": "mrasudwdk87n",
+    "2027-01-19_pom_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-19_pom_Subbiano": "mqgp5xpec24f6",
+    "2027-01-20_mat_COT": "mqgp5xpev7h1m",
+    "2027-01-20_mat_M.S.Savino": "mqgp5xpe79zho",
+    "2027-01-20_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-20_pom_M.S.Savino": "mqgp5xpekiw12",
+    "2027-01-20_pom_Subbiano": "mqgp5xpemfnc0",
+    "2027-01-21_mat_COT": "mrasudwdk87n",
+    "2027-01-21_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-21_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-21_pom_M.S.Savino": "mqgp5xpe79zho",
+    "2027-01-21_pom_Subbiano": "mqgp5xpec24f6",
+    "2027-01-22_mat_COT": "mqgp5xpe3wotk",
+    "2027-01-22_mat_M.S.Savino": "mqgp5xpe79zho",
+    "2027-01-22_mat_Subbiano": "mqgp5xpev7h1m",
+    "2027-01-22_pom_M.S.Savino": "mqgp5xpemfnc0",
+    "2027-01-22_pom_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-25_mat_COT": "mqgp5xpec24f6",
+    "2027-01-25_mat_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-25_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-25_pom_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-25_pom_Subbiano": "mrasudwdk87n",
+    "2027-01-26_mat_COT": "mqgp5xpe8eeqy",
+    "2027-01-26_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-26_mat_Subbiano": "mqgp5xpehbrke",
+    "2027-01-26_pom_M.S.Savino": "mqgp5xpec24f6",
+    "2027-01-26_pom_Subbiano": "mqgp5xpe3wotk",
+    "2027-01-27_mat_COT": "mqgp5xpe79zho",
+    "2027-01-27_mat_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-27_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-27_pom_M.S.Savino": "mqgp5xpekiw12",
+    "2027-01-27_pom_Subbiano": "mqgp5xpeohiai",
+    "2027-01-28_mat_COT": "mrasudwdk87n",
+    "2027-01-28_mat_M.S.Savino": "mqgp5xpeohiai",
+    "2027-01-28_mat_Subbiano": "mqgp5xpe6gb6b",
+    "2027-01-28_pom_M.S.Savino": "mqgp5xpe79zho",
+    "2027-01-28_pom_Subbiano": "mqgp5xpec24f6",
+    "2027-01-29_mat_COT": "mqgp5xpev7h1m",
+    "2027-01-29_mat_M.S.Savino": "mqgp5xpe3wotk",
+    "2027-01-29_mat_Subbiano": "mqgp5xpe79zho",
+    "2027-01-29_pom_M.S.Savino": "mqgp5xpemfnc0",
+    "2027-01-29_pom_Subbiano": "mrasudwdk87n",
+    "2027-01-30_mat_COT": "mqgp5xpev7h1m"
   },
   "closedDays": [
     "2026-12-07",
@@ -1192,11 +1420,13 @@ const CONFIG = {
       ]
     }
   },
-  // Referente 15/12/2026: gennaio 2027 si fa solo per periferiche (M.S.Savino,
-  // Subbiano) e COT. Le due CdC di Arezzo restano fuori da gennaio.
   "placeInactive": {
-    "Baldaccio": ["2027-01"],
-    "Guadagnoli": ["2027-01"]
+    "Baldaccio": [
+      "2027-01"
+    ],
+    "Guadagnoli": [
+      "2027-01"
+    ]
   },
   "placeActiveFrom": {
     "Baldaccio": "2027-01",
