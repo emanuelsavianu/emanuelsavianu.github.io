@@ -45,11 +45,11 @@ jobs:
       # la variabile di repo non lo spegne.
       MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '23 6 * * 1' && vars.SENTINEL_REAL != 'off' && 'real' || 'dry') }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Sonda l'endpoint
         run: |

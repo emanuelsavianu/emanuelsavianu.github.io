@@ -28,3 +28,9 @@ zone_name = "savianu.it"
 [[send_email]]
 name = "SEND_EMAIL"
 
+# ── Vars ──────────────────────────────────────────────────────────────────────
+# Via di consegna primaria: RESEND_API_KEY (secret del worker, non qui).
+# Dominio mittente verificato su Resend: send.savianu.it (eu-west-1, 29/12/2026).
+[vars]
+RESEND_FROM = "savianu.it modulo internazionale <noreply@send.savianu.it>"
+

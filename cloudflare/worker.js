@@ -189,7 +189,11 @@ async function deliver(env, message) {
         text: message.text,
       }),
     });
-    if (!r.ok) throw new Error('resend_' + r.status);
+    if (!r.ok) {
+      const detail = await r.text().catch(() => '');
+      console.error('intl-inquiry: resend HTTP ' + r.status + ' ' + detail.slice(0, 200));
+      throw new Error('resend_' + r.status);
+    }
     return 'resend';
   }
   if (env.SEND_EMAIL) {
